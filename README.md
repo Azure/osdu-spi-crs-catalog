@@ -9,6 +9,9 @@
 
 CRS Catalog answers lookups and searches for coordinate reference systems, coordinate transformations, and their areas of use, so callers can interpret and convert spatial data consistently.
 
+> [!NOTE]
+> Version 2.0.0 aligns version numbers across the OSDU SPI service repositories. The major bump does not by itself mark a breaking change.
+
 ## At a glance
 
 | | |
