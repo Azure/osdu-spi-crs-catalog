@@ -40,7 +40,7 @@
         <jackson2.version>2.21.8</jackson2.version>
         <jackson3.version>3.1.8</jackson3.version>
         <!-- CVE-2026-49844: log4j-api < 2.25.5 mishandles non-finite floats in MapMessage JSON serialization -->
-        <log4j.version>2.25.5</log4j.version>
+        <log4j.version>2.25.6</log4j.version>
         <!-- Nested spring-boot-dependencies → mockito-bom ignores consumer mockito.version; pin explicitly.
              Mockito 5.20+ pulls ByteBuddy with Java 25 support (Epic 82 tip 13). -->
         <mockito.version>5.23.0</mockito.version>
