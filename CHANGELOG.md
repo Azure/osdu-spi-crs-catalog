@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-crs-catalog/compare/v2.0.0...v2.0.1) (2026-12-19)
+
+
+### 🔧 Miscellaneous
+
+* Sync template updates ([b6b6912](https://github.com/Azure/osdu-spi-crs-catalog/commit/b6b691254d1718d747af3911ac1db7bb7fff294c))
+* Sync template updates ([f823812](https://github.com/Azure/osdu-spi-crs-catalog/commit/f8238124f931b15647fd4376628fe80bfce05055))
+* **template-sync:** Sync template updates (updated 2026-12-14) ([57ee244](https://github.com/Azure/osdu-spi-crs-catalog/commit/57ee244f51ff61e30c955cd3dab5508f3d4801b5))
+* **template-sync:** Sync template updates (updated 2026-12-18) ([d4f0eaf](https://github.com/Azure/osdu-spi-crs-catalog/commit/d4f0eafd8f998fc74a24aba33f21001bcd322433))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-crs-catalog/compare/v1.4.0...v2.0.0) (2026-12-01)
 
 
