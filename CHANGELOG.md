@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-crs-catalog/compare/v2.0.0...v2.0.1) (2026-12-22)
+
+
+### 🔧 Miscellaneous
+
+* **notice:** Refresh NOTICE from Component Governance ([804cf21](https://github.com/Azure/osdu-spi-crs-catalog/commit/804cf212e67656b902d73d093bebde6a18e1ccaa))
+* **notice:** Refresh NOTICE from Component Governance ([edaefef](https://github.com/Azure/osdu-spi-crs-catalog/commit/edaefef09c0e79331bd47a35e84bae8803b2e982))
+* Sync template updates ([e488d0e](https://github.com/Azure/osdu-spi-crs-catalog/commit/e488d0e1fd47cfb96c88b51b04d15b1bdffb5811))
+* Sync template updates ([b6b6912](https://github.com/Azure/osdu-spi-crs-catalog/commit/b6b691254d1718d747af3911ac1db7bb7fff294c))
+* Sync template updates ([f823812](https://github.com/Azure/osdu-spi-crs-catalog/commit/f8238124f931b15647fd4376628fe80bfce05055))
+* **template-sync:** Sync template updates (updated 2026-12-14) ([57ee244](https://github.com/Azure/osdu-spi-crs-catalog/commit/57ee244f51ff61e30c955cd3dab5508f3d4801b5))
+* **template-sync:** Sync template updates (updated 2026-12-18) ([d4f0eaf](https://github.com/Azure/osdu-spi-crs-catalog/commit/d4f0eafd8f998fc74a24aba33f21001bcd322433))
+* **template-sync:** Sync template updates (updated 2026-12-19) ([706dcda](https://github.com/Azure/osdu-spi-crs-catalog/commit/706dcda84944ea2b25fda5d88bea5b827d7715ad))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-crs-catalog/compare/v1.4.0...v2.0.0) (2026-12-01)
 
 
